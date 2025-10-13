@@ -128,7 +128,6 @@ function ChatInterface({ apiBase }) {
               }}>
                 OpenAI Model
                 <span style={{ fontSize: '10px', fontWeight: 'normal', color: '#666', marginLeft: '8px' }}>
-                  (gpt-3.5-turbo is cheapest, gpt-4o is best)
                 </span>
               </label>
               <select
