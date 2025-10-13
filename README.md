@@ -20,7 +20,7 @@ A full-stack AI-powered coding agent that generates Python solutions, runs test 
 ## Features
 
 ### Backend (FastAPI + OpenAI)
-- **AI Solution Generation**: Uses GPT-3.5-turbo to generate Python solutions
+- **AI Solution Generation**: Uses GPT-3.5-turbo or selected models to generate Python solutions
 - **Demo Mode**: Run without API key for testing and development
 - **Automated Testing**: Executes test cases via subprocess
 - **Batch Evaluation**: Run agent on multiple problems, calculate aggregate score (e.g., "7/10 problems solved = 70%")
