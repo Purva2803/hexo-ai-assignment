@@ -1,0 +1,152 @@
+[
+  {
+    "problem": "You are given a string `expression` consisting of characters including parentheses `()`, square brackets `[]`, and curly braces `{}`. Your task is to determine if the brackets in the expression are balanced. A string with balanced brackets means that each opening bracket has a corresponding closing bracket of the same type and they are correctly nested.\n\n**Input:**\n- A single string `expression` (1 â‰¤ |expression| â‰¤ 10^3) containing characters from the set `{(), [], {}}` and possibly other non-bracket characters.\n\n**Output:**\n- Return `True` if the brackets in the expression are balanced, otherwise return `False`.\n\n**Sample Input / Sample Output:**\n```\n\"()\"            -> True\n\"([])\"          -> True\n\"{[()]}\"        -> True\n\"{[(])}\"        -> False\n\"([)]\"          -> False\n\"((()))\"        -> True\n\"(()\"           -> False\n```\n\n**Function signature**\n```python\ndef is_balanced_brackets(expression):\n    \"\"\"\n    Checks if all the brackets in the given expression are balanced.\n    :param expression: A string containing characters including parentheses, square brackets, and curly braces.\n    :return: True if the brackets are balanced, False otherwise.\n    \"\"\"\n```",
+    "test_cases": [
+      [["()"], true],
+      [["([])"], true],
+      [["{[()]}"], true],
+      [["{[(])}"], false],
+      [["([)]"], false],
+      [["((()))"], true],
+      [["(()"], false],
+      [[""], true],
+      [["{[}]"], false],
+      [["a(b)c[d]{e}"], true]
+    ]
+  },
+  {
+    "problem": "You are given a list of integers `numbers`. Your task is to implement a function `find_mode` that determines the mode of the list, which is the element that appears most frequently. In the event of a tie, where multiple elements share the highest frequency, return the smallest of these elements. If the list is empty, the function should return `None`.\n\n**Input:**\n- A list of integers `numbers` (0 â‰¤ len(numbers) â‰¤ 10^5), integers in range [-10^9, 10^9].\n\n**Output:**\n- An integer representing the mode, or `None` if empty.\n\n**Sample Input / Sample Output:**\n```\n[1, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5]   -> 4\n[6, 6, 7, 7, 8]                     -> 6\n[]                                   -> None\n```\n\n**Function signature**\n```python\ndef find_mode(numbers):\n    \"\"\"\n    Returns the mode of the list of integers. If there is a tie, returns the smallest element among them.\n    Returns None if the list is empty.\n    :param numbers: List of integers\n    :return: Integer or None\n    \"\"\"\n```",
+    "test_cases": [
+      [[[1,2,2,3,3,4,4,4,5,5,5]], 4],
+      [[[1,1,2,2,3,3]], 1],
+      [[[7,7,7,8,8,9]], 7],
+      [[[10,20,20,10,30]], 10],
+      [[[5,5,5,5,5]], 5],
+      [[[]], null],
+      [[[1]], 1],
+      [[[3,1,4,1,5,9,2,6,5,3,5]], 5],
+      [[[100,200,300,100,200,300]], 100],
+      [[[1,2,3,4,5,6,7,8,9,10]], 1]
+    ]
+  },
+  {
+    "problem": "You are tasked with implementing a function `generate_prime_numbers(limit)` that efficiently generates all prime numbers up to a specified limit using the Sieve of Eratosthenes algorithm. Your function should return a list of these prime numbers.\n\n**Input:**\n- An integer `limit` (1 â‰¤ limit â‰¤ 10^6), representing the upper bound up to which prime numbers should be generated.\n\n**Output:**\n- A list of integers, where each integer is a prime number less than or equal to `limit`.\n\n**Sample Input / Sample Output:**\n```\n30  -> [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]\n```\n\n**Function signature**\n```python\ndef generate_prime_numbers(limit):\n    \"\"\"\n    Generate a list of prime numbers up to a given limit using the Sieve of Eratosthenes algorithm.\n    :param limit: Integer upper bound.\n    :return: List of prime numbers â‰¤ limit.\n    \"\"\"\n```",
+    "test_cases": [
+      [[10], [2,3,5,7]],
+      [[20], [2,3,5,7,11,13,17,19]],
+      [[1], []],
+      [[0], []],
+      [[2], [2]],
+      [[30], [2,3,5,7,11,13,17,19,23,29]],
+      [[50], [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47]],
+      [[100], [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97]],
+      [[150], [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101,103,107,109,113,127,131,137,139,149]],
+      [[2], [2]]
+    ]
+  },
+  {
+    "problem": "You are tasked with writing a regular expression to validate URLs. The URLs can optionally start with `http` or `https`. They should not include other protocols such as `ftp`, `mailto`, etc. The regular expression should be case-insensitive. Your solution should include a function `is_valid_url` that takes a string as input and returns `True` if the string is a valid URL according to the specified rules, and `False` otherwise.\n\n**Sample Input / Sample Output:**\n```\nhttp://example.com       -> True\nhttps://example.com      -> True\nexample.com              -> True\nftp://example.com        -> False\nmailto:test@example.com  -> False\n```\n\n**Function signature**\n```python\ndef is_valid_url(url):\n    \"\"\"\n    Validates if the given URL is valid according to the specified rules.\n    :param url: str\n    :return: bool\n    \"\"\"\n```",
+    "test_cases": [
+      [["http://example.com"], true],
+      [["https://example.com"], true],
+      [["example.com"], true],
+      [["ftp://example.com"], false],
+      [["mailto:test@example.com"], false],
+      [["http://sub.domain.co.uk"], true],
+      [["https://example.com:8080/path/to/resource"], true],
+      [["example.com/path/to/resource"], true],
+      [["http://example"], false],
+      [["https://example.c"], false]
+    ]
+  },
+  {
+    "problem": "You are given a string in `snake_case` format. Your task is to write a function `convert_snake_to_camel` that converts this string into `camelCase` format. The function should handle strings with multiple underscores and should also work for strings that are already in `camelCase` or `PascalCase`.\n\n**Sample Input / Sample Output:**\n```\nhello_world      -> helloWorld\nthis_is_a_test   -> thisIsATest\nalreadyCamelCase -> alreadyCamelCase\nPascalCase       -> pascalCase\n```\n\n**Function signature**\n```python\ndef convert_snake_to_camel(snake_str):\n    \"\"\"\n    Convert a string from snake_case to camelCase format.\n    :param snake_str: str\n    :return: str\n    \"\"\"\n```",
+    "test_cases": [
+      [["hello_world"], "helloWorld"],
+      [["this_is_a_test"], "thisIsATest"],
+      [["alreadyCamelCase"], "alreadyCamelCase"],
+      [["PascalCase"], "pascalCase"],
+      [["multiple__underscores__here"], "multipleUnderscoresHere"],
+      [["singleword"], "singleword"],
+      [["_leading_underscore"], "_leadingUnderscore"],
+      [["trailing_underscore_"], "trailingUnderscore_"],
+      [[""], ""],
+      [["ALL_CAPS_SNAKE_CASE"], "allCapsSnakeCase"]
+    ]
+  },
+  {
+    "problem": "You are given a list of integers. Your task is to implement a sorting algorithm to sort the list in ascending order. You are not allowed to use any built-in sorting functions or libraries. Implement your own sorting algorithm, such as bubble sort, insertion sort, or quicksort. The function must RETURN the sorted list.\n\n**Input:** A list of integers, e.g., `[64, 34, 25, 12, 22, 11, 90]`\n**Output:** A sorted list in ascending order, e.g., `[11, 12, 22, 25, 34, 64, 90]`\n\nYour function must return the sorted list (not sort in place).",
+    "test_cases": [
+      [[[64, 34, 25, 12, 22, 11, 90]], [11, 12, 22, 25, 34, 64, 90]],
+      [[[5, 1, 4, 2, 8]], [1, 2, 4, 5, 8]],
+      [[[1, 2, 3, 4, 5]], [1, 2, 3, 4, 5]],
+      [[[5, 4, 3, 2, 1]], [1, 2, 3, 4, 5]],
+      [[[2,1,1,1,1]], [1,1,1,1,2]],
+      [[[]], []],
+      [[[1]], [1]],
+      [[[2,1]], [1,2]],
+      [[[3,3,3,3,3]], [3,3,3,3,3]],
+      [[[-1,-2,-3,-4,-5]], [-5,-4,-3,-2,-1]]
+    ]
+  },
+  {
+    "problem": "You are developing a text editor that requires highlighting all occurrences of a specific word within a given text. Your task is to implement a function `highlight_word` that accepts two parameters: a string `text` and a string `word`. The function should return a new string where each occurrence of `word` in `text` is enclosed in asterisks (*). Ensure that only whole words are highlighted, not substrings of other words.\n\n**Sample Input / Sample Output:**\n```\nPython is a great programming language. Python is versatile.\nPython\n-> *Python* is a great programming language. *Python* is versatile.\n```\n\n**Function signature**\n```python\ndef highlight_word(text, word):\n    \"\"\"\n    Highlights all occurrences of a specific word in a given text by surrounding it with asterisks (*).\n    :param text: str\n    :param word: str\n    :return: str\n    \"\"\"\n```",
+    "test_cases": [
+      [["Python is great", "Python"], "*Python* is great"],
+      [["Python is great, python is fun", "Python"], "*Python* is great, python is fun"],
+      [["python is great, Python is fun", "python"], "*python* is great, *Python* is fun"],
+      [["PythonPython", "Python"], "PythonPython"],
+      [["Python is great. Python.", "Python"], "*Python* is great. *Python*."],
+      [["Python", "Python"], "*Python*"],
+      [["Python is great", "python"], "Python is great"],
+      [["Python is great", "is"], "Python *is* great"],
+      [["Python is great", "Python is"], "Python is great"],
+      [["", "Python"], ""]
+    ]
+  },
+  {
+    "problem": "Implement a simple calculator that performs basic arithmetic operations. Your program should read two numbers and an operator from the input, then output the result of the operation. The calculator should support addition (+), subtraction (-), multiplication (*), and division (/). If the input operator is invalid or if division by zero is attempted, the program should output an appropriate error message.\n\n**Input:**\n- First line: floating-point number (first operand)\n- Second line: floating-point number (second operand)\n- Third line: single character (operator)\n\n**Output:**\n- Single line: result of operation or error message\n\n**Sample Input / Sample Output:**\n```\n5.0\n3.0\n+\n-> The result of 5.0 + 3.0 is 8.0\n10.0\n0.0\n/\n-> Error: Division by zero is not allowed.\n7.0\n2.0\n%\n-> Error: Invalid operator.\n```\n\n**Function signature**\n```python\ndef simple_calculator(a, b, op):\n    \"\"\"\n    Simulates a simple calculator that performs arithmetic operations based on user input.\n    Handles addition, subtraction, multiplication, and division.\n    Outputs an error message for invalid operators or division by zero.\n    \"\"\"\n```",
+    "test_cases": [
+      [[10, 5, "+"], "The result of 10.0 + 5.0 is 15.0"],
+      [[10, 5, "-"], "The result of 10.0 - 5.0 is 5.0"],
+      [[10, 5, "*"], "The result of 10.0 * 5.0 is 50.0"],
+      [[10, 5, "/"], "The result of 10.0 / 5.0 is 2.0"],
+      [[10, 0, "/"], "Error: Division by zero is not allowed."],
+      [[10, 5, "^"], "Error: Invalid operator."],
+      [["a", 5, "+"], "Error: Invalid input. Please enter numeric values for the numbers."],
+      [[10, "b", "-"], "Error: Invalid input. Please enter numeric values for the numbers."],
+      [["c", "d", "*"], "Error: Invalid input. Please enter numeric values for the numbers."],
+      [[0, 0, "/"], "Error: Division by zero is not allowed."]
+    ]
+  },
+  {
+    "problem": "You are given a list of web server log entries. Implement `parse_logs` to return a dictionary mapping client IP â†’ number of requests. Each log entry string begins with the IP as the first token.\n\n**Sample Input / Sample Output:**\n```\n['192.168.1.1 GET /', '192.168.1.2 POST /login', '192.168.1.1 GET /home']\n-> {'192.168.1.1': 2, '192.168.1.2': 1}\n```\n\n**Function signature**\n```python\ndef parse_logs(log_entries):\n    \"\"\"\n    Parses a list of web server log entries and returns a dictionary mapping each client's IP address to the number of requests they have made.\n    \"\"\"\n```",
+    "test_cases": [
+      [[["192.168.1.1 GET /"]], {"192.168.1.1":1}],
+      [[["192.168.1.1 GET /", "192.168.1.2 POST /login"]], {"192.168.1.1":1,"192.168.1.2":1}],
+      [[["192.168.1.1 GET /","192.168.1.1 POST /login","192.168.1.1 GET /home"]], {"192.168.1.1":3}],
+      [[["192.168.1.1 GET /","192.168.1.2 POST /login","192.168.1.3 GET /home"]], {"192.168.1.1":1,"192.168.1.2":1,"192.168.1.3":1}],
+      [[["192.168.1.1 GET /","192.168.1.1 POST /login","192.168.1.2 GET /home","192.168.1.2 POST /logout"]], {"192.168.1.1":2,"192.168.1.2":2}],
+      [[[]], {}],
+      [[["10.0.0.1 GET /","10.0.0.2 POST /login","10.0.0.1 GET /home","10.0.0.3 POST /logout","10.0.0.2 GET /"]], {"10.0.0.1":2,"10.0.0.2":2,"10.0.0.3":1}],
+      [[["172.16.0.1 GET /","172.16.0.1 POST /login","172.16.0.1 GET /home","172.16.0.1 POST /logout"]], {"172.16.0.1":4}],
+      [[["192.168.1.1 GET /","192.168.1.2 POST /login","192.168.1.1 GET /home","192.168.1.3 POST /logout","192.168.1.2 GET /","192.168.1.3 POST /"]], {"192.168.1.1":2,"192.168.1.2":2,"192.168.1.3":2}],
+      [[["192.168.1.1 GET /","192.168.1.1 POST /login","192.168.1.1 GET /home","192.168.1.1 POST /logout","192.168.1.1 GET /"]], {"192.168.1.1":5}]
+    ]
+  },
+  {
+    "problem": "You are given a list of file paths in a Unix-like file system. Implement `find_common_prefix` to identify the longest common prefix among all paths. Return empty string if none or list empty.\n\n**Sample Input / Sample Output:**\n```\n['/home/user/documents/report.txt','/home/user/pictures/photo.png','/home/user/music/song.mp3']\n-> '/home/user/'\n```\n\n**Function signature**\n```python\ndef find_common_prefix(paths):\n    \"\"\"\n    Finds the longest common prefix among a list of file paths.\n    :param paths: List of strings\n    :return: Longest common prefix string\n    \"\"\"\n```",
+    "test_cases": [
+      [[["/home/user/documents/report.txt","/home/user/pictures/photo.png","/home/user/music/song.mp3"]], "/home/user/"],
+      [[["/usr/bin/python","/usr/bin/pip","/usr/bin/virtualenv"]], "/usr/bin/"],
+      [[["/var/log/syslog","/var/log/auth.log"]], "/var/log/"],
+      [[["/etc/nginx/nginx.conf","/etc/nginx/sites-available/default"]], "/etc/nginx/"],
+      [[["/home/user","/home/user2"]], "/home/"],
+      [[["/home/user/documents","/home/user/documents/report.txt"]], "/home/user/documents"],
+      [[["/home/user","/home/user"]], "/home/user"],
+      [[[]], ""],
+      [[["/"]], "/"],
+      [[["/home/user/documents/report.txt"]], "/home/user/documents/report.txt"]
+    ]
+  }
+]

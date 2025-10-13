@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Tahoma', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #ECE9D8; /* Classic XP beige background */
+}
+
+code, pre {
+  font-family: 'Consolas', 'Courier New', 'Lucida Console', monospace;
+}
+
+/* Windows XP Classic Scrollbar */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border: 1px solid #d4d0c8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #ffffff 0%, #d4d0c8 100%);
+  border: 1px solid #8b8b8b;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #ffffff 0%, #b8b4ac 100%);
+}
+
+::-webkit-scrollbar-button {
+  background: linear-gradient(to bottom, #ffffff 0%, #d4d0c8 100%);
+  border: 1px solid #8b8b8b;
+  height: 16px;
+  width: 16px;
+}
+
+/* Windows XP Window Styles */
+.xp-window {
+  background: #ffffff;
+  border: 1px solid #0054E3;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.xp-title-bar {
+  background: linear-gradient(to bottom, #0058E6 0%, #3C8CF7 50%, #0058E6 100%);
+  padding: 4px 6px;
+  border-bottom: 1px solid #0054E3;
+  font-weight: bold;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+/* XP Button Style */
+.xp-button {
+  background: linear-gradient(to bottom, #ffffff 0%, #ece9d8 100%);
+  border: 1px solid #003C74;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.8);
+  padding: 4px 12px;
+  font-family: 'Tahoma', sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.xp-button:hover {
+  background: linear-gradient(to bottom, #fefefe 0%, #d8e9fd 100%);
+  border-color: #0054E3;
+}
+
+.xp-button:active {
+  background: linear-gradient(to bottom, #ece9d8 0%, #ffffff 100%);
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+/* XP Green Start Button Style */
+.xp-button-green {
+  background: linear-gradient(to bottom, #7EDB5A 0%, #3DB92F 100%);
+  border: 1px solid #2D9B1C;
+  color: white;
+  font-weight: bold;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.xp-button-green:hover {
+  background: linear-gradient(to bottom, #8FE86B 0%, #4DC93F 100%);
+}
+
+.xp-button-green:active {
+  background: linear-gradient(to bottom, #3DB92F 0%, #7EDB5A 100%);
+}
+
+/* Loading Spinner Animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+

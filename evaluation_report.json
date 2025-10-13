@@ -1,0 +1,102 @@
+{
+  "timestamp": "2025-10-13T18:38:22.341152",
+  "summary": {
+    "total_problems": 10,
+    "solved_problems": 1,
+    "failed_problems": 9,
+    "evaluation_score": 10.0,
+    "average_test_pass_rate": 0.12
+  },
+  "details": [
+    {
+      "problem_number": 1,
+      "problem_text": "You are given a string `expression` consisting of characters including parentheses `()`, square brackets `[]`, and curly braces `{}`. Your task is to determine if the brackets in the expression are ba",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 2,
+      "problem_text": "You are given a list of integers `numbers`. Your task is to implement a function `find_mode` that determines the mode of the list, which is the element that appears most frequently. In the event of a ",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 3,
+      "problem_text": "You are tasked with implementing a function `generate_prime_numbers(limit)` that efficiently generates all prime numbers up to a specified limit using the Sieve of Eratosthenes algorithm. Your functio",
+      "score": 0.2,
+      "passed_tests": 2,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 4,
+      "problem_text": "You are tasked with writing a regular expression to validate URLs. The URLs can optionally start with `http` or `https`. They should not include other protocols such as `ftp`, `mailto`, etc. The regul",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 5,
+      "problem_text": "You are given a string in `snake_case` format. Your task is to write a function `convert_snake_to_camel` that converts this string into `camelCase` format. The function should handle strings with mult",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 6,
+      "problem_text": "You are given a list of integers. Your task is to implement a sorting algorithm to sort the list in ascending order. You are not allowed to use any built-in sorting functions or libraries. Implement y",
+      "score": 1.0,
+      "passed_tests": 10,
+      "total_tests": 10,
+      "solved": true,
+      "error": null
+    },
+    {
+      "problem_number": 7,
+      "problem_text": "You are developing a text editor that requires highlighting all occurrences of a specific word within a given text. Your task is to implement a function `highlight_word` that accepts two parameters: a",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 8,
+      "problem_text": "Implement a simple calculator that performs basic arithmetic operations. Your program should read two numbers and an operator from the input, then output the result of the operation. The calculator sh",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 9,
+      "problem_text": "You are given a list of web server log entries. Implement `parse_logs` to return a dictionary mapping client IP \u00e2\u2020\u2019 number of requests. Each log entry string begins with the IP as the first token.\n\n**",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    },
+    {
+      "problem_number": 10,
+      "problem_text": "You are given a list of file paths in a Unix-like file system. Implement `find_common_prefix` to identify the longest common prefix among all paths. Return empty string if none or list empty.\n\n**Sampl",
+      "score": 0.0,
+      "passed_tests": 0,
+      "total_tests": 10,
+      "solved": false,
+      "error": null
+    }
+  ]
+}
